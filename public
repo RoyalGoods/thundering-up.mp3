@@ -1,0 +1,40 @@
+
+HTML Audio Player Code
+Here’s a clean player for your anthem:
+
+html
+Copy
+Edit
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thundering Up Anthem</title>
+  <style>
+    body {
+      background-color: #0b0c10;
+      color: white;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding-top: 50px;
+    }
+    h1 {
+      color: #00aaff;
+      text-shadow: 2px 2px 4px black;
+    }
+    audio {
+      margin-top: 30px;
+      width: 80%;
+      max-width: 500px;
+    }
+  </style>
+</head>
+<body>
+  <h1>🎵 Thundering Up Anthem 🎵</h1>
+  <audio controls>
+    <source src="https://raw.githubusercontent.com/RoyalGoods/thundering-up.mp3/main/thundering-up.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+</body>
+</html>
